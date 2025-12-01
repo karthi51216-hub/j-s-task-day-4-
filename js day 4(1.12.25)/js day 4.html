@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS DAY 4 </title>
+</head>
+<body>
+    <h1> TASK 1 </h1> 
+    <h2>using loop</h2>
+    <script>
+        for(let i = 1; i < 10; i++){
+          document.write(i);
+        }
+    </script>
+<hr>
+
+
+<h1> TASK 2 </h1>
+<h2>even numbers</h2>
+<script>
+    for(let i = 2; i < 20; i++){
+          document.write(i);
+    }
+</script>
+<hr>
+
+<h1> TASK 3 </h1>
+ <h2>10 to 1 loop</h2>
+ <script>
+     let i = 10;
+      while(i > 1) {
+        document.write(i);
+        i--;
+    }
+ </script>
+ <hr>
+
+<h1> TASK 4 </h1>
+<h2>use do while</h2>
+<script>
+    let j = 1;
+    do{
+     document.write("hello world!"
+     );
+     i++;
+    } while( i <= 5);
+</script>
+<hr>
+
+<h1> TASK 5 </h1>
+<h2> over an array</h2>
+<script>
+const fruits= ["banana","apple","cherry","mango"];
+ for (const  fruit of fruits){
+    document.write(fruit + "<br>");
+ }
+</script>
+<hr>
+
+<h1> TASK 6 </h1>
+<h2>use in loop</h2>
+<script>
+    const person ={
+name:" karthi",
+age:"28",
+location:"thamil nadu",
+profession:"developer"};
+      for(const key in person){
+        document.write(key + ": " + person[key] + "<br>");
+      }
+</script>
+
+<hr>
+
+<h1>TASK 7 </h1>
+<script>
+let sum =0 ;
+for(let i = 1; i <= 10; i++){
+   sum += i;
+}
+document.write("the sum is: " + sum);
+</script>
+<hr>
+
+
+<h1> TASK 8 </h1>
+<h2>first num is greater then 50</h2>
+<script>
+    const numbers = [10,20,35,55,60,70];
+    let firstgraterthen50 = null;
+    for(let i = 0; i < numbers.lenth; i++){
+    if(numbers[i]>50){
+        firstgreaterthen50 = numbers[i];
+        break;
+    }
+}
+document.write("greater then 50 is:",greaterthen50 );
+</script>
+<hr>
+
+<h1> TASK 9 </h1>
+<h2>diviable by  3 </h2>
+<script>
+    for(let i = 1; i <= 10; i++){
+        if(i % 3===0){
+            continue;
+        }
+        document.write(i);
+    }
+</script>
+<hr>
+
+<h1> TASK 10 </h1>
+<h2> mulitiplication table for using 5 for loop</h2>
+<script>
+    for (let i = 1; i <=10; i++){
+    document.write("5 * " + i + "=" +(5 * i) + "<br>");
+    }
+</script>
+<hr>
+
+<h1> TASK 11 </h1>
+<h2>reverse a string using loop</h2>
+
+<script>
+    let str = "thamni";
+    let reversed ="";
+    for(let i = str.length -1; i >= 0; i--){
+       reversed +=str[i];
+    }
+      document.write(reversed);
+</script>
+<hr>
+
+<h1> TASK 12 </h1>
+
+<h2> count a vowels in a string using loop</h2>
+<script>
+    let  text = "thami";
+      let count ="1";
+      let vowels ="aeiou";
+      for(let i = 0;i <text.length; i++){
+        if(vowels.includes(text[i]))
+        {
+            count++;
+        }
+      }
+      document.write("number of vowels: ",count);
+</script>
+<hr>
+
+<h1> TASK 13 </h1>
+<h2> find tha largest num using loop</h2>
+
+<script>
+    let num = [25,60,44,21,66,79,100];
+    let largest = num[0];
+    for(let i = 1; i< num.length; i++){
+        if (num[i] > largest){
+            largest = num[i];
+        }
+    }
+    document.write("largest num: ", largest);
+</script>
+<hr>
+
+<h1>TASK 14 </h1>
+<h2>
+    print all odd number using for loop
+</h2>
+<script>
+    for(let i = 1; i<=30; i++){
+        if(i % 2 === 0){
+            document.write(i,"<br>");
+        }
+    }
+</script>
+<hr>
+
+<h1>TASK 15 </h1>
+<h2>calculate and print the sum even numbers</h2>
+<script>
+     let sums = 0;
+     for(let i = 2; i <= 100; i += 2){
+        sums += i;
+     }
+     document.write("sum of even numbers between 1 and 100:","<br>",sum);
+</script>
+</body>
+</html>
